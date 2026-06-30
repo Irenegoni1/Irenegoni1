@@ -20,13 +20,13 @@ Soy una ingeniera informática apasionada por la arquitectura de sistemas, la in
 
 ### 🚀 Proyectos destacados
 
-* **[Angular CI/CD Pipeline](https://github.com/Irenegoni1/angular-ci-pipeline):** Entorno frontend robusto configurado con estándares de calidad (ESLint) y pipelines avanzados de CI/CD automatizados mediante GitHub Actions, incluyendo auditorías de seguridad y SBOM.
-* **[Docker Python Microservices](https://github.com/Irenegoni1/docker-python-microservices):** Arquitectura de servicios orquestada con Docker Compose, integrando aplicaciones en Python con bases de datos MySQL y gestión de persistencia de datos.
-* **[Spotify Analytics](https://github.com/Irenegoni1/SpotifyAnalytics):** Aplicación web en PHP que consume la API de Spotify para análisis y reportes en PDF.
+* **[Canard-project](https://github.com/Irenegoni1/canard-project):** Agentes realizados encargados de generar planes de prueba y de automatizarlos con Playwright optimizados en FinOps con la posibilidad de lanzarlos utilizando una pagina web.
+* * **[Spotify Analytics](https://github.com/Irenegoni1/SpotifyAnalytics):** Aplicación web en PHP que consume la API de Spotify para análisis y reportes en PDF.
 * **[Action-Snap](https://github.com/Irenegoni1/Action-Snap):** App móvil nativa (Android) con backend en Java para el seguimiento de rutinas de entrenamiento.
-* **[canard-project](https://github.com/Irenegoni1/canard-project):** Agentes realizados encargados de generar planes de prueba y de automatizarlos con Playwright optimizados en FinOps con la posibilidad de lanzarlos utilizando una pagina web.
 * **[Twitch-Analytics-API](https://github.com/Irenegoni1/Twitch-Analytics-API):** Integración de servicios para la extracción y análisis de datos de plataformas de streaming mediante PHP.
 * **[PokemonChampions](https://github.com/Irenegoni1/PokemonChampions):** Aplicación interactiva basada en JavaScript, enfocada en la experiencia de usuario y lógica de frontend.
+* **[Angular CI/CD Pipeline](https://github.com/Irenegoni1/angular-ci-pipeline):** Entorno frontend robusto configurado con estándares de calidad (ESLint) y pipelines avanzados de CI/CD automatizados mediante GitHub Actions, incluyendo auditorías de seguridad y SBOM.
+* **[Docker Python Microservices](https://github.com/Irenegoni1/docker-python-microservices):** Arquitectura de servicios orquestada con Docker Compose, integrando aplicaciones en Python con bases de datos MySQL y gestión de persistencia de datos.
 
 ---
 
