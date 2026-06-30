@@ -29,11 +29,6 @@ Soy una ingeniera informática apasionada por la arquitectura de sistemas, la in
 
 ---
 
-### 📊 Estadísticas de GitHub
-![Irene's GitHub stats](https://github-readme-stats.vercel.app/api?username=Irenegoni1&show_icons=true&theme=radical)
-
----
-
 ### 📫 ¿Cómo conectar conmigo?
 
 * **LinkedIn:** [linkedin.com/in/irenegonihoughton](https://www.linkedin.com/in/irenegonihoughton) 
